@@ -7,62 +7,80 @@ using std::endl;
 class C_Program {
 private:
     int coolness;
-    int Aura;
-    int Based;
+    int aura;
+    int based;
 
 public:
     C_Program();
-    C_Program(int coolness, int Aura, int Based);
+    C_Program(int c, int a, int b);
+
+    //public funvtion 1
     bool samecoolness(C_Program a ,C_Program b);
+
+    //public function 2
+    int totalvibe();
 };
 
 class python : public C_Program{
 private:
+//1 private variable 
     int soy;
 
 public:
     python();
-    python(int s)
+    python(int c, int a, int b,int s);
+
+    // 1 public function 
+    int netvibe ();
 };
 
-
-C_Program::C_Program (int coolness, int Aura, int Based){
-    python(c, a, b)
-};
-
+// definayions c program
 C_Program::C_Program (){
-    python ()
+    coolness = 0;
+    aura = 0;
+    based = 0;
 };
 
-python::python (){
-    c=0;
-    a=0;
-    b=0;
-    s=0;
+C_Program::C_Program (int c, int a, int b){
+    coolness = c;
+    aura = a;
+    based = b;
 };
 
-python::python (int c, int a, int b, int s){
-coolness= c;
-Aura= a;
-Base= b;
-soy=s;
-}
 
-int main() {
-    C_Program  Oracle(100,100,100)
-    C_Program Linux(0,0,0)
-
-    cout << Oracle.samecoolnesssize (Oracle, Linux) << endl;
-
-
-    return 0;
-
-}
-
-bool C_Program::samecoolnesssize(C_Program a ,C_Program b) {
+bool C_Program::samecoolness(C_Program a, C_Program b) {
     if (a.coolness == b.coolness) {
         return true; 
         } else {
             return true;
     }
+}
+
+int C_Program::totalvibe() {
+     return coolness+aura+based;
+}
+// python defination S
+
+python::python (){
+    soy = 0;
+};
+
+python::python (int c, int a, int b, int s){
+    soy = s;
+};
+
+int python::netvibe () {
+    return  totalvibe() - soy;
+};
+
+int main() {
+    C_Program  Oracle(100,100,100);
+    C_Program Linux(50,50,50);
+    python Chud(0,0,0,100);
+
+    cout << Oracle.samecoolness(Oracle, Linux) << endl;
+    cout << Oracle.totalvibe () << endl;
+    cout << Chud.netvibe () <<  endl;
+
+    return 0;
 }
