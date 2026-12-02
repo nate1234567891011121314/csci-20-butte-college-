@@ -9,7 +9,7 @@ int main() {
 
     std::cout << "Light Bulb Simulation ";
 //std::cout the letters being output from the code  and pretty much what i hope to accomplish the << point at what the meesage i want to show and the semihicomine ends the sentence
-    // 2. The AND operator (&&) requires BOTH to be true
+    // 2. The AND operator (&&) is spefically for bool requires BOTH to be true
     bool isLightBulbShining = isSwitchOn && hasPower;
 // a third Boolen vairbale has to be made for when "isStichOn" and "hasPower" are ture and the computer has a the knowlege of what happens when both are true and sets them equall and && represents AND 
   // so the sentence is Boolean variable isLightBulbShining equalviant to when isSitchON and Has power are true end sentence
@@ -19,9 +19,9 @@ int main() {
   //sentence is saying IF IS LIGHT BUBLB SHINING IS TRUE ENTER THIS TEXT POINTS AT TEXT THE LIGHTBULB IS ON THE ROOM IS BRIGHT IF ANYHTING ELSE THE LIGHTBULB IS OFF THE ROOM IS DARK END SENTECNE AND END PARAGRPAH 
   //IF ZERO ERRORS CLOSE DOOR THAT MAIN LEFT OPEN
     if (isLightBulbShining) {
-        std::cout << " The light bulb is on The room is bright. ;
+        std::cout << " The light bulb is on The room is bright." ;
     } else {
-        std::cout << " The light bulb is off The room is dark. ;
+        std::cout << " The light bulb is off The room is dark." ;
     }
 
     return 0;
