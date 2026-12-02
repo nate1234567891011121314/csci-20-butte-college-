@@ -1,4 +1,4 @@
- 123       
+
 class Base {
 private:
     int x;
