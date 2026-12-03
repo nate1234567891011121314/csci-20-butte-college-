@@ -13,15 +13,44 @@ public:
 /*must have defualt constructer form safelty of c++ myself and others */
 Nat_arith();
 Nat_arith(int, int);
-int addition ();
+int add(int, int)
+void addition (){answer=add(left,right);
+                return ; }
 
  };
 
-Nat_arith::Nat_arith(){
-    left = 1;
-    right = 1;
-    answer = 1;
-}
+ class Z_arith : public Nat_arith(){
+private:
+    int Z_left;
+    int Z_right;
+    int Z_answer;
+
+public: 
+    Z_arith();
+    Z_arith(int, int);
+    void Z_addition(){Z_answer=add(Z_left,Z_right);
+                        return ; }
+    void Z_subtraction(int,int);
+    viod z_subtraction () (Z_left,Z_right)  
+
+ };
+
+Z_arith::Z_arith(){
+    Z_left=1;
+    Z_right=1;
+    Z_answer=1;
+};
+
+ Z_arith::Z_arith(){
+    Z_left=l;
+    Z_right=r;
+    Z_answer=0;
+};
+
+NAt_arith::
+    
+
+
 
 Nat_arith(int l, int r) {
 //must assire that l and r are naural 
