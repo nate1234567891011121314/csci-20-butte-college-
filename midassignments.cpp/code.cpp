@@ -1,15 +1,17 @@
 #include"code.hpp"
 
 int main() {
-    c
+    cout << "hello world" << endl;
     return 0;
 }
 
-int NAt_arith::add (int l, int r, int a){
-    retunr l+r;
+int Nat_arith::add (int l, int r) {
+    return l + r;
 }
 
-
-Z_arith
-int int both greater than one add
-else int int less than 1 sub
+int Z_arith::add(int l, int r) {
+    int x = l
+    for(int i, i<r,i+=r)
+        x = mult(x+1)
+        return x;
+}
