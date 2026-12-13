@@ -34,7 +34,7 @@ public:
                              return ;}
     int expo(int,int);
     void Z_expo() {z_answer = expo (z_left, z_right)
-                             return;}
+                             return ; }
                              
     };
 
